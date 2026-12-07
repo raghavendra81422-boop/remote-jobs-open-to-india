@@ -2,7 +2,7 @@
 
 A daily-updated list of **remote roles whose own listing says they are open to candidates in India**, in an Indian region, across APAC, or worldwide. Every role was confirmed open on the employer’s own hiring system within the last 72 hours.
 
-**Last updated:** 2026-12-06 10:38 UTC · **Roles:** 300
+**Last updated:** 2026-12-07 11:42 UTC · **Roles:** 300
 
 > **Read the full listing before you apply.** The employer, not this list, decides who is eligible.
 > Never pay anyone to apply for a job.
@@ -31,6 +31,7 @@ A daily-updated list of **remote roles whose own listing says they are open to c
 | Company | Role | Location | Eligibility | Posted | Link |
 |---|---|---|---|---|---|
 | StarTree | Software Engineer, Data | India (Remote) | India | 2026-12-03 | [Details](https://rolivajobs.com/jobs/software-engineer-data-startree-ede3d8c5-7678-4db3-92f1-358f499677f8?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://job-boards.greenhouse.io/startree/jobs/6182426004) |
+| Vultr | Software Engineer, Developer Relations | Remote - India | India | 2026-12-03 | [Details](https://rolivajobs.com/jobs/software-engineer-developer-relations-vultr-a4d62109-6dbf-4cbd-b5fa-ac2aa5e6eaa1?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/Vultr/2a5aad17-aad6-40e2-8708-c791fd833a78/application) |
 | Vultr | DevOps Engineer, Developer Relations | Remote - India | India | 2026-11-30 | [Details](https://rolivajobs.com/jobs/devops-engineer-developer-relations-vultr-6cff3b31-357b-4639-8b6c-203c4db9cdaf?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/Vultr/ce91a915-c2fc-432e-918e-cefae90a017e/application) |
 | Juniper Square | Principal Engineer - India (Remote) | India | India | 2026-11-27 | [Details](https://rolivajobs.com/jobs/principal-engineer-india-remote-juniper-square-83248e1e-32f4-4d15-a8f8-79269dacf585?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/junipersquare/92a6d781-0bfe-4712-9fd2-56e2cffb6072/application) |
 | Weave | Senior Software Mobile Engineer | India | India | 2026-11-26 | [Details](https://rolivajobs.com/jobs/senior-software-mobile-engineer-weave-794cb07a-3ad4-4eed-9d99-d3ddd9752318?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/weave/98c78234-8904-4aa5-9197-b48397688a22/application) |
@@ -83,7 +84,6 @@ A daily-updated list of **remote roles whose own listing says they are open to c
 | Socure | Senior Backend Engineer | Hybrid - India | India | 2026-04-30 | [Details](https://rolivajobs.com/jobs/senior-backend-engineer-socure-6b424d3c-9d6d-46ac-bca3-5f3ce1e2e3b1?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/socure/9a12825d-0267-4663-84cf-601798baeaa9/application) |
 | Kantiv | Staff Software Engineer, Backend | Remote - India | India | 2026-04-28 | [Details](https://rolivajobs.com/jobs/staff-software-engineer-backend-kantiv-d94111f6-13bf-4519-8bfe-0ed5adc36ae0?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/kantiv/f5515034-6780-4f76-b9c2-30eaec86c284/application) |
 | Cyberhaven | Software Engineer (MacOS Endpoint) | India Remote | India | 2026-04-10 | [Details](https://rolivajobs.com/jobs/software-engineer-macos-endpoint-cyberhaven-c9d2a78e-3a18-4fb8-a129-65ef35132066?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/Cyberhaven/23c6f735-13a2-4c4e-a8dc-a95ffd95f57e/application) |
-| Summation | Senior Software Engineer | India | India | 2026-03-11 | [Details](https://rolivajobs.com/jobs/senior-software-engineer-summation-dc755665-eadf-4c8a-b2f5-32cc2acf6149?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/summation/766c0ce5-01fa-4879-8fb1-c5e04afda0ab/application) |
 
 ### Product manager (17)
 
@@ -139,6 +139,18 @@ A daily-updated list of **remote roles whose own listing says they are open to c
 | SupplyHouse.com | QA Engineer | Remote, Remote, India | Region of India | 2026-08-10 | [Details](https://rolivajobs.com/jobs/qa-engineer-supplyhouse-com-4d38d5d7-1640-4a38-8b10-269de20fe150?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://boards.greenhouse.io/supplyhouse/jobs/6133142004?gh_jid=6133142004) |
 | Amperos | RCM Quality Assurance Specialist | India (Remote) | India | 2026-06-05 | [Details](https://rolivajobs.com/jobs/rcm-quality-assurance-specialist-amperos-46c5e10a-522b-4ac5-8245-8ccc31b0c2af?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/amperos/ba4297bd-961b-4394-bc59-a8918db3f38c/application) |
 
+### Customer support (7)
+
+| Company | Role | Location | Eligibility | Posted | Link |
+|---|---|---|---|---|---|
+| Twilio | Technical Support Engineer 2 | Remote - India | India | 2026-12-04 | [Details](https://rolivajobs.com/jobs/technical-support-engineer-2-twilio-1a53f14a-e5ba-4fd5-b3f8-e5ef787c3b86?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://job-boards.greenhouse.io/twilio/jobs/8437972) |
+| Twilio | Technical Support Engineer 2 | Remote - India | India | 2026-12-02 | [Details](https://rolivajobs.com/jobs/technical-support-engineer-2-twilio-c43391e8-a03d-486b-9aea-84d3f7d83257?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://job-boards.greenhouse.io/twilio/jobs/8414242) |
+| HighLevel | Customer Support Representative I | India | India | 2026-11-12 | [Details](https://rolivajobs.com/jobs/customer-support-representative-i-highlevel-ea896458-a4c2-44ce-aeb1-19a7c39ebb7a?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.lever.co/gohighlevel/4c689515-9c5c-4935-b983-dc2f4a6525b9/apply) |
+| Twilio | Technical Support Engineer 2 | Remote - India | India | 2026-11-05 | [Details](https://rolivajobs.com/jobs/technical-support-engineer-2-twilio-b7327381-d41e-4da6-bb9e-1b1718d3c071?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://job-boards.greenhouse.io/twilio/jobs/8028473) |
+| ClickHouse | Senior Technical Customer Support Engineer - India | India | India | 2026-10-22 | [Details](https://rolivajobs.com/jobs/senior-technical-customer-support-engineer-india-clickhouse-a4c541b1-e35d-4c68-95ff-c8af4cbd205e?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/clickhouse/7cc3bb05-168b-47e3-ad0e-606cf7e64b8b/application) |
+| Litellm | Senior Support Engineer, EMEA and APAC | India | India | 2026-07-24 | [Details](https://rolivajobs.com/jobs/senior-support-engineer-emea-and-apac-litellm-e34cfc35-6dd1-4618-971a-0b205d4fa038?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/litellm/41941f09-c92e-4305-9c2e-afcd660cdedf/application) |
+| Litellm | Senior Support Engineer, EMEA and APAC | India | India | 2026-07-07 | [Details](https://rolivajobs.com/jobs/senior-support-engineer-emea-and-apac-litellm-4b706e87-1cc5-4664-8501-eba7faa228af?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/litellm/e103c38c-60e3-4b8c-b391-cf7c20a20080/application) |
+
 ### Data analyst (7)
 
 | Company | Role | Location | Eligibility | Posted | Link |
@@ -163,17 +175,6 @@ A daily-updated list of **remote roles whose own listing says they are open to c
 | AlphaSense | Senior Engineering Manager - Product Platforms | Remote - India | India | 2026-09-14 | [Details](https://rolivajobs.com/jobs/senior-engineering-manager-product-platforms-alphasense-ebb445d2-0259-43a1-bba2-8780a7a6a12c?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://job-boards.greenhouse.io/alphasense/jobs/8805562002) |
 | Twilio | Senior Engineering Manager (L5) | Remote - India | India | 2026-06-16 | [Details](https://rolivajobs.com/jobs/senior-engineering-manager-l5-twilio-33388851-886e-4bcd-89bd-99ffd59fc04b?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://job-boards.greenhouse.io/twilio/jobs/8001804) |
 
-### Customer support (6)
-
-| Company | Role | Location | Eligibility | Posted | Link |
-|---|---|---|---|---|---|
-| Twilio | Technical Support Engineer 2 | Remote - India | India | 2026-12-02 | [Details](https://rolivajobs.com/jobs/technical-support-engineer-2-twilio-c43391e8-a03d-486b-9aea-84d3f7d83257?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://job-boards.greenhouse.io/twilio/jobs/8414242) |
-| HighLevel | Customer Support Representative I | India | India | 2026-11-12 | [Details](https://rolivajobs.com/jobs/customer-support-representative-i-highlevel-ea896458-a4c2-44ce-aeb1-19a7c39ebb7a?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.lever.co/gohighlevel/4c689515-9c5c-4935-b983-dc2f4a6525b9/apply) |
-| Twilio | Technical Support Engineer 2 | Remote - India | India | 2026-11-05 | [Details](https://rolivajobs.com/jobs/technical-support-engineer-2-twilio-b7327381-d41e-4da6-bb9e-1b1718d3c071?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://job-boards.greenhouse.io/twilio/jobs/8028473) |
-| ClickHouse | Senior Technical Customer Support Engineer - India | India | India | 2026-10-22 | [Details](https://rolivajobs.com/jobs/senior-technical-customer-support-engineer-india-clickhouse-a4c541b1-e35d-4c68-95ff-c8af4cbd205e?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/clickhouse/7cc3bb05-168b-47e3-ad0e-606cf7e64b8b/application) |
-| Litellm | Senior Support Engineer, EMEA and APAC | India | India | 2026-07-24 | [Details](https://rolivajobs.com/jobs/senior-support-engineer-emea-and-apac-litellm-e34cfc35-6dd1-4618-971a-0b205d4fa038?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/litellm/41941f09-c92e-4305-9c2e-afcd660cdedf/application) |
-| Litellm | Senior Support Engineer, EMEA and APAC | India | India | 2026-07-07 | [Details](https://rolivajobs.com/jobs/senior-support-engineer-emea-and-apac-litellm-4b706e87-1cc5-4664-8501-eba7faa228af?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/litellm/e103c38c-60e3-4b8c-b391-cf7c20a20080/application) |
-
 ### Account executive (4)
 
 | Company | Role | Location | Eligibility | Posted | Link |
@@ -187,7 +188,7 @@ A daily-updated list of **remote roles whose own listing says they are open to c
 
 | Company | Role | Location | Eligibility | Posted | Link |
 |---|---|---|---|---|---|
-| phData | Senior Data Engineer | India - Remote | India | 2026-10-09 | [Details](https://rolivajobs.com/jobs/senior-data-engineer-phdata-9f0c31fd-4b1c-47b8-854f-5f14db0829ad?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://www.phdata.io/jobs?gh_jid=8111674) |
+| phData | Sr. Data Engineer | India - Remote | India | 2026-10-09 | [Details](https://rolivajobs.com/jobs/sr-data-engineer-phdata-9f0c31fd-4b1c-47b8-854f-5f14db0829ad?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://www.phdata.io/jobs?gh_jid=8111674) |
 | Outmarket | Senior Data Engineer | Remote US | India | 2026-06-20 | [Details](https://rolivajobs.com/jobs/senior-data-engineer-outmarket-421c510c-6122-485a-8d69-d82d52064a74?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/outmarket/f1ad2211-ad8e-4c7d-8fd3-350904f24e2c/application) |
 | Precision AQ | Principal Data Engineer | Remote, India | India | 2026-05-13 | [Details](https://rolivajobs.com/jobs/principal-data-engineer-precision-aq-cd74ae36-cb73-4204-bb28-ac6510bb9ecc?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://job-boards.greenhouse.io/precisionaq/jobs/5995115004) |
 | Precision Medicine Group | Principal Data Engineer | Remote, India | India | 2026-05-13 | [Details](https://rolivajobs.com/jobs/principal-data-engineer-precision-medicine-group-46f7aac3-38e6-49b1-a3e9-08d692f13614?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/5995113004) |
@@ -232,6 +233,13 @@ A daily-updated list of **remote roles whose own listing says they are open to c
 | Imagineart | Performance Marketing Manager | India | India | 2026-11-19 | [Details](https://rolivajobs.com/jobs/performance-marketing-manager-imagineart-07dd3b43-3df0-4cfc-bb8d-327abac94fe7?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/imagineart/2f630f8b-73aa-4e73-a1ee-c0c946189c60/application) |
 | Axelera | APAC Marketing Manager/Director - Edge AI Semiconductors | India (remote) | India | 2026-10-30 | [Details](https://rolivajobs.com/jobs/apac-marketing-manager-director-edge-ai-semiconductors-axelera-61fd7581-4040-455c-8326-d71caaa34b88?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/axelera/460f2f71-652a-4360-b034-ea290b4120aa/application) |
 
+### Program manager (2)
+
+| Company | Role | Location | Eligibility | Posted | Link |
+|---|---|---|---|---|---|
+| AlphaSense | Staff Technical Program Manager | Remote - India | India | 2026-12-04 | [Details](https://rolivajobs.com/jobs/staff-technical-program-manager-alphasense-54a39f38-28b8-45fa-94bc-9d60d0b26caa?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://job-boards.greenhouse.io/alphasense/jobs/8972001002) |
+| AlphaSense India | Staff Technical Program Manager | Remote - India | India | 2026-12-04 | [Details](https://rolivajobs.com/jobs/staff-technical-program-manager-alphasense-india-4676fd2e-27e9-4d53-974a-2d760894e51f?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://job-boards.greenhouse.io/alphasenseindia/jobs/8952100002) |
+
 ### Security engineer (2)
 
 | Company | Role | Location | Eligibility | Posted | Link |
@@ -257,10 +265,11 @@ A daily-updated list of **remote roles whose own listing says they are open to c
 |---|---|---|---|---|---|
 | Trm Labs | Recruiting Coordinator (Contract) | New Delhi, India | India | 2026-12-01 | [Details](https://rolivajobs.com/jobs/recruiting-coordinator-contract-trm-labs-e105f826-19d5-4add-bdd9-4048005c97c2?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/trm-labs/242cd1a8-a3fa-423b-a136-6cd57dfbce1d/application) |
 
-### Other roles (159)
+### Other roles (156)
 
 | Company | Role | Location | Eligibility | Posted | Link |
 |---|---|---|---|---|---|
+| Amplitude | Senior Customer Success Architect | Remote-India (PEO) | India | 2026-12-07 | [Details](https://rolivajobs.com/jobs/senior-customer-success-architect-amplitude-f7ba7577-5289-4dfa-b2ca-dd0086e65fa3?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/amplitude/e2ba3428-c5d6-4366-8cb3-da53f9d52036/application) |
 | Atlan | Senior Executive Assistant - EPD Leadership | India | India | 2026-12-03 | [Details](https://rolivajobs.com/jobs/senior-executive-assistant-epd-leadership-atlan-aa2d083a-763e-4ac5-b6aa-5c2829df348e?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/atlan/266b2368-2e54-4968-984f-d654f53fb044/application) |
 | DISCO | Review Manager - India (Remote) | Remote , India | India | 2026-12-03 | [Details](https://rolivajobs.com/jobs/review-manager-india-remote-disco-b6e1b97b-4cbc-47f0-ac75-016c79f92e8b?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://www.csdisco.com/careers-listing?gh_jid=8970268002) |
 | NewRocket | AI/ML Architect | India - Remote | India | 2026-12-03 | [Details](https://rolivajobs.com/jobs/ai-ml-architect-newrocket-3bc0a406-f7dd-45fb-970a-992ad77bcbe5?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://www.newrocket.com/careers/job?gh_jid=6279312004&gh_jid=6279312004) |
@@ -416,10 +425,6 @@ A daily-updated list of **remote roles whose own listing says they are open to c
 | Chainalysis Careers | Client Account Director - Public Sector - Intelligence | New Delhi | India | 2026-04-19 | [Details](https://rolivajobs.com/jobs/client-account-director-public-sector-intelligence-chainalysis-careers-38f26bd0-9e68-49e4-89bc-02db6cc6d3a8?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/chainalysis-careers/4a0910ba-fcda-4cec-9c9a-1a439100a0e1/application) |
 | Databricks | Manager, Forward Deployed Engineering | Remote - India | India | 2026-04-14 | [Details](https://rolivajobs.com/jobs/manager-forward-deployed-engineering-databricks-f4f106b4-3468-4815-98c5-744a0fa2f935?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8503068002) |
 | ClickHouse | Senior Consulting Engineer - India | India | India | 2026-04-09 | [Details](https://rolivajobs.com/jobs/senior-consulting-engineer-india-clickhouse-7dfba791-8b7e-440f-8bcf-6ff4aa02e594?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/clickhouse/c3a55a5b-479c-409c-b5c5-8e0eec6b25f2/application) |
-| Savvymoney | Senior Software Development Engineer, Backend (India) | India | India | 2026-03-18 | [Details](https://rolivajobs.com/jobs/senior-software-development-engineer-backend-india-savvymoney-32d68dfc-0b1f-449e-bb96-d768405e8d4e?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/savvymoney/126f643c-2e75-4d55-b662-8c1beaccf62e/application) |
-| Neo4j | Cloud Operations Engineer | Remote: India | India | 2026-03-11 | [Details](https://rolivajobs.com/jobs/cloud-operations-engineer-neo4j-418e4c91-9127-46f5-95d7-1241944f3002?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://boards.greenhouse.io/neo4j/jobs/4662175006?gh_jid=4662175006) |
-| Riveron | Associate Director - Salesforce Revenue Cloud | India | India | 2026-03-10 | [Details](https://rolivajobs.com/jobs/associate-director-salesforce-revenue-cloud-riveron-ae5f64d7-0c73-4c5b-b7c7-419b194a171d?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/riveron/f82878bd-29d3-4482-bb88-c31c233275c4/application) |
-| HighLevel | Full Stack Builder (Team of One) | India | India | 2026-03-06 | [Details](https://rolivajobs.com/jobs/full-stack-builder-team-of-one-highlevel-60bc5d6d-03a0-408b-baf3-a7e6dc5516b4?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.lever.co/gohighlevel/ce928065-f2cf-4412-a5e7-32677e6f4e4b/apply) |
 
 ## Disclaimer
 
