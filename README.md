@@ -2,7 +2,7 @@
 
 A daily-updated list of **remote roles whose own listing says they are open to candidates in India**, in an Indian region, across APAC, or worldwide. Every role was confirmed open on the employer’s own hiring system within the last 72 hours.
 
-**Last updated:** 2026-12-13 15:23 UTC · **Roles:** 297
+**Last updated:** 2026-12-14 17:14 UTC · **Roles:** 300
 
 > **Read the full listing before you apply.** The employer, not this list, decides who is eligible.
 > Never pay anyone to apply for a job.
@@ -26,10 +26,12 @@ A daily-updated list of **remote roles whose own listing says they are open to c
 
 ## Roles
 
-### Software engineer (52)
+### Software engineer (54)
 
 | Company | Role | Location | Eligibility | Posted | Link |
 |---|---|---|---|---|---|
+| AlphaSense | Staff Engineer, Software | Remote - India | India | 2026-12-14 | [Details](https://rolivajobs.com/jobs/staff-engineer-software-alphasense-861d0709-8749-4570-86df-b275e8155e1b?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://job-boards.greenhouse.io/alphasense/jobs/8985155002) |
+| AlphaSense India | Staff Engineer, Software | Remote - India | India | 2026-12-14 | [Details](https://rolivajobs.com/jobs/staff-engineer-software-alphasense-india-b371be77-1059-44dc-b29a-05b9e0d4087b?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://job-boards.greenhouse.io/alphasenseindia/jobs/8982445002) |
 | Oscilar | Sr./Staff Backend Engineer - Java (India) | Remote - India | India | 2026-12-09 | [Details](https://rolivajobs.com/jobs/sr-staff-backend-engineer-java-india-oscilar-90a37f35-f272-43cb-bc65-c3c9ad056bc1?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/oscilar/391606dc-7a8d-49c1-8bef-37b8531c35fa/application) |
 | StarTree | Software Engineer, Data | India (Remote) | India | 2026-12-03 | [Details](https://rolivajobs.com/jobs/software-engineer-data-startree-ede3d8c5-7678-4db3-92f1-358f499677f8?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://job-boards.greenhouse.io/startree/jobs/6182426004) |
 | Juniper Square | Principal Software Engineer - India | India | India | 2026-11-27 | [Details](https://rolivajobs.com/jobs/principal-software-engineer-india-juniper-square-83248e1e-32f4-4d15-a8f8-79269dacf585?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/junipersquare/92a6d781-0bfe-4712-9fd2-56e2cffb6072/application) |
@@ -268,10 +270,11 @@ A daily-updated list of **remote roles whose own listing says they are open to c
 |---|---|---|---|---|---|
 | Aptura | Project Management AI Research Contributor | Global | Worldwide | 2026-10-19 | [Details](https://rolivajobs.com/jobs/project-management-ai-research-contributor-aptura-197587af-60b5-4201-85dd-27f9db8bc11b?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/aptura/8f1a4314-7b11-4092-932c-d43144f66171/application) |
 
-### Other roles (150)
+### Other roles (151)
 
 | Company | Role | Location | Eligibility | Posted | Link |
 |---|---|---|---|---|---|
+| Databricks | Manager/Senior Manager, Forward Deployed Engineering | Remote - India | India | 2026-12-14 | [Details](https://rolivajobs.com/jobs/manager-senior-manager-forward-deployed-engineering-databricks-3d890098-3afc-4e88-8651-35fe8d0865d3?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002) |
 | Ocrolus Inc. | Senior Implementation Specialist | Remote - IND | India | 2026-12-11 | [Details](https://rolivajobs.com/jobs/senior-implementation-specialist-ocrolus-inc-716af026-cc90-4ed3-9f23-953f0113b724?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://job-boards.greenhouse.io/ocrolusinc/jobs/6283772004) |
 | Syndigo | Designer I | Remote - India | India | 2026-12-10 | [Details](https://rolivajobs.com/jobs/designer-i-syndigo-73eb9933-d459-4eeb-9ad1-9b64ffef7647?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://syndigo.com/open-positions/?gh_jid=6281955004) |
 | Weave | Implementation Specialist, Single | India | India | 2026-12-10 | [Details](https://rolivajobs.com/jobs/implementation-specialist-single-weave-767daeda-623d-458e-b968-6c4c3c4acd47?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/weave/1aba39c0-af16-4ec1-9b1c-4c082069c635/application) |
