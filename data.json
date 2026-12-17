@@ -1,15 +1,30 @@
 {
  "list": "remote-india",
  "title": "Remote jobs open to applicants in India",
- "generated_at": "2026-12-16T13:21:41.731Z",
+ "generated_at": "2026-12-17T07:24:35.222Z",
  "source": "https://rolivajobs.com",
  "licence": {
   "selection_and_arrangement": "CC-BY-4.0",
   "job_facts": "Belong to their publishers; each row links to the original posting."
  },
  "paused": false,
- "count": 296,
+ "count": 291,
  "jobs": [
+  {
+   "id": "3e11b73d-1347-4363-8c89-2c85e039738c",
+   "title": "Video Annotators: Paid Task On AI Training Data",
+   "company": "Terac",
+   "location": "India",
+   "eligibility": "india",
+   "eligibility_text": "India named by the employer",
+   "role": null,
+   "posted_date": "2026-12-16",
+   "roliva_url": "https://rolivajobs.com/jobs/video-annotators-paid-task-on-ai-training-data-terac-3e11b73d-1347-4363-8c89-2c85e039738c",
+   "apply_url": "https://jobs.ashbyhq.com/terac/3d1ec70e-308b-4e2b-a117-b735c3e96fab/application",
+   "source_ats": "ashby",
+   "first_seen_at": "2026-12-16T13:45:53.032Z",
+   "last_checked_at": "2026-12-16T13:45:53.032Z"
+  },
   {
    "id": "c977d0f4-47e7-461e-b966-ae0d6decfa77",
    "title": "Technical Support Engineer 2",
@@ -26,7 +41,7 @@
    "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8486142",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-12-16T10:53:14.693Z",
-   "last_checked_at": "2026-12-16T10:53:14.693Z"
+   "last_checked_at": "2026-12-16T22:53:45.754Z"
   },
   {
    "id": "f452d074-fdc6-413e-860a-8c69fbf5756b",
@@ -44,7 +59,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasenseindia/jobs/8984935002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-12-15T17:15:32.655Z",
-   "last_checked_at": "2026-12-15T17:15:32.655Z"
+   "last_checked_at": "2026-12-17T05:16:30.262Z"
   },
   {
    "id": "13ad662f-117a-4939-8769-da31115937ef",
@@ -179,7 +194,7 @@
    "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8473209",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-12-14T22:51:15.708Z",
-   "last_checked_at": "2026-12-15T22:52:11.500Z"
+   "last_checked_at": "2026-12-16T22:53:45.754Z"
   },
   {
    "id": "09deabd7-20df-484e-b0a3-6cb98ad60b7c",
@@ -197,7 +212,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasenseindia/jobs/8970267002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-12-12T05:11:56.989Z",
-   "last_checked_at": "2026-12-15T17:15:32.655Z"
+   "last_checked_at": "2026-12-17T05:16:30.262Z"
   },
   {
    "id": "9f09273c-445e-46bb-8569-5cf1922e2592",
@@ -212,7 +227,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasenseindia/jobs/8970264002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-12-12T05:11:56.989Z",
-   "last_checked_at": "2026-12-15T17:15:32.655Z"
+   "last_checked_at": "2026-12-17T05:16:30.262Z"
   },
   {
    "id": "50375725-a399-42d7-9f15-5ee52486d97d",
@@ -263,7 +278,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/e11c722e-5a50-428b-bef5-d34bb4cfc53d/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-12-10T20:48:36.085Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "c4e45510-86da-46d7-9c98-657908ed6276",
@@ -299,7 +314,7 @@
    "apply_url": "https://jobs.ashbyhq.com/Level-AI/e8098206-7151-43e2-9f52-38e82c4ddf9e/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-12-11T05:17:58.262Z",
-   "last_checked_at": "2026-12-15T17:23:36.467Z"
+   "last_checked_at": "2026-12-17T05:24:32.688Z"
   },
   {
    "id": "03c1b7c0-0cf5-4024-b09a-2b5b7bbbf698",
@@ -317,7 +332,7 @@
    "apply_url": "https://jobs.ashbyhq.com/Level-AI/530be12f-c547-4aef-bb83-51706ec31dce/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-12-11T05:17:58.262Z",
-   "last_checked_at": "2026-12-15T17:23:36.467Z"
+   "last_checked_at": "2026-12-17T05:24:32.688Z"
   },
   {
    "id": "73eb9933-d459-4eeb-9ad1-9b64ffef7647",
@@ -365,7 +380,7 @@
    "apply_url": "https://jobs.ashbyhq.com/weave/1aba39c0-af16-4ec1-9b1c-4c082069c635/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-11-05T08:14:17.832Z",
-   "last_checked_at": "2026-12-15T09:47:30.380Z"
+   "last_checked_at": "2026-12-16T21:49:07.494Z"
   },
   {
    "id": "0fba853a-c762-410c-b947-81b79864bbb2",
@@ -401,7 +416,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8978191002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-12-09T13:03:19.465Z",
-   "last_checked_at": "2026-12-15T13:10:21.187Z"
+   "last_checked_at": "2026-12-17T01:12:40.194Z"
   },
   {
    "id": "7fb4acf4-9057-4d5f-85ec-d5b471867367",
@@ -419,7 +434,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasenseindia/jobs/8958819002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-12-09T17:08:59.927Z",
-   "last_checked_at": "2026-12-15T17:15:32.655Z"
+   "last_checked_at": "2026-12-17T05:16:30.262Z"
   },
   {
    "id": "a04d6ba0-d1b3-4b4c-a937-0a8c8d461091",
@@ -434,7 +449,7 @@
    "apply_url": "https://jobs.lever.co/lyrahealth/69a19461-7251-419c-846f-0b3f885d4fdd/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-12-10T22:51:54.518Z",
-   "last_checked_at": "2026-12-15T10:59:10.723Z"
+   "last_checked_at": "2026-12-16T23:00:53.988Z"
   },
   {
    "id": "a01a83f4-2df5-4d1b-a9b7-9bfe26d4873c",
@@ -470,7 +485,7 @@
    "apply_url": "https://jobs.ashbyhq.com/oscilar/391606dc-7a8d-49c1-8bef-37b8531c35fa/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T07:55:19.726Z",
-   "last_checked_at": "2026-12-15T08:52:59.798Z"
+   "last_checked_at": "2026-12-16T20:54:32.104Z"
   },
   {
    "id": "bc137fa3-5a53-42a0-8a6d-680b865e8116",
@@ -485,7 +500,7 @@
    "apply_url": "https://ensono.com/company/careers/jobs-board/?gh_jid=4760800005",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-12-08T08:44:39.406Z",
-   "last_checked_at": "2026-12-16T08:52:07.776Z"
+   "last_checked_at": "2026-12-16T20:52:30.795Z"
   },
   {
    "id": "e34cfc35-6dd1-4618-971a-0b205d4fa038",
@@ -542,21 +557,6 @@
    "last_checked_at": "2026-12-16T11:52:44.326Z"
   },
   {
-   "id": "40d5fd3c-a96e-45ba-80f1-fe6de4fba571",
-   "title": "Sales Operations & Executive Assistant",
-   "company": "Fresh Prints",
-   "location": "India (Remote)",
-   "eligibility": "india",
-   "eligibility_text": "India named by the employer",
-   "role": null,
-   "posted_date": "2026-12-07",
-   "roliva_url": "https://rolivajobs.com/jobs/sales-operations-executive-assistant-fresh-prints-40d5fd3c-a96e-45ba-80f1-fe6de4fba571",
-   "apply_url": "https://job-boards.greenhouse.io/freshprints/jobs/6280805004",
-   "source_ats": "greenhouse",
-   "first_seen_at": "2026-12-07T16:17:08.476Z",
-   "last_checked_at": "2026-12-15T04:26:20.958Z"
-  },
-  {
    "id": "fa78fdd8-55b4-4efc-b6c5-aabe9ea09bdf",
    "title": "Data Center Design Lead, APAC",
    "company": "Nebius",
@@ -569,7 +569,7 @@
    "apply_url": "https://careers.nebius.com/?gh_jid=5060153101",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-12-07T17:22:44.122Z",
-   "last_checked_at": "2026-12-15T05:31:09.814Z"
+   "last_checked_at": "2026-12-16T17:33:25.702Z"
   },
   {
    "id": "87329d30-3e12-42b6-8ff5-5fd7eba134f8",
@@ -587,7 +587,7 @@
    "apply_url": "https://www.newrocket.com/careers/job?gh_jid=6281628004&gh_jid=6281628004",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-12-07T15:17:35.364Z",
-   "last_checked_at": "2026-12-15T03:25:42.721Z"
+   "last_checked_at": "2026-12-16T15:27:06.566Z"
   },
   {
    "id": "54a39f38-28b8-45fa-94bc-9d60d0b26caa",
@@ -623,7 +623,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasenseindia/jobs/8952100002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-12-04T17:03:51.444Z",
-   "last_checked_at": "2026-12-15T17:15:32.655Z"
+   "last_checked_at": "2026-12-17T05:16:30.262Z"
   },
   {
    "id": "aa2d083a-763e-4ac5-b6aa-5c2829df348e",
@@ -638,7 +638,7 @@
    "apply_url": "https://jobs.ashbyhq.com/atlan/266b2368-2e54-4968-984f-d654f53fb044/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-12-03T16:13:18.955Z",
-   "last_checked_at": "2026-12-15T16:26:51.004Z"
+   "last_checked_at": "2026-12-17T04:28:01.767Z"
   },
   {
    "id": "b6e1b97b-4cbc-47f0-ac75-016c79f92e8b",
@@ -668,7 +668,7 @@
    "apply_url": "https://www.newrocket.com/careers/job?gh_jid=6279312004&gh_jid=6279312004",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-12-03T15:12:51.775Z",
-   "last_checked_at": "2026-12-15T15:26:02.374Z"
+   "last_checked_at": "2026-12-17T03:27:20.012Z"
   },
   {
    "id": "5ccc4904-146d-4ccf-b92e-f346f9d7f95f",
@@ -716,7 +716,7 @@
    "apply_url": "https://job-boards.greenhouse.io/startree/jobs/6182426004",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-12-03T08:39:25.891Z",
-   "last_checked_at": "2026-12-15T08:51:59.283Z"
+   "last_checked_at": "2026-12-16T20:53:31.140Z"
   },
   {
    "id": "3375e096-d156-4701-804f-0b1e01a2290d",
@@ -761,7 +761,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/7c852b33-6790-42c1-8d39-b1a99fd5ad5f/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-12-02T20:39:44.619Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "5768b7fd-37f2-49e5-84f6-68859ba4c5a1",
@@ -797,7 +797,7 @@
    "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-12-02T10:36:10.578Z",
-   "last_checked_at": "2026-12-15T22:52:11.500Z"
+   "last_checked_at": "2026-12-16T22:53:45.754Z"
   },
   {
    "id": "b31898b2-f2e1-48a8-9445-02dd8c177602",
@@ -827,7 +827,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/e6b3c8fa-57a6-41e7-80c2-495fd4633e9e/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-12-01T20:52:09.244Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "45bdc652-d829-415c-9bdd-da13186482f2",
@@ -842,7 +842,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/fd03614c-fa80-412b-ab01-1feaba0f1f38/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-12-01T20:52:09.244Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "9f231a00-7c98-4be7-a311-64686e0d48b1",
@@ -857,7 +857,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/3c43d439-a583-4917-bc05-0b47c30a3a72/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-12-01T20:52:09.244Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "385a9d08-47b5-467b-ae2c-96fef22c4b1c",
@@ -872,7 +872,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/ba8ee6d3-4d8d-4128-b39c-040f3d0879e4/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-12-01T20:52:09.244Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "513a72bf-3fe5-4284-bf1c-2f1e839b61a4",
@@ -887,7 +887,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/d829f1e8-830e-45e7-8624-93ddcf7e635a/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-12-01T20:52:09.244Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "c2df8811-3387-4054-a856-d2fad46e3142",
@@ -902,7 +902,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/2f27a99b-e61d-4c93-8880-9da59036e4f7/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-12-01T20:52:09.244Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "49108b73-f4b7-4eb6-9720-90a6aa826469",
@@ -920,7 +920,7 @@
    "apply_url": "https://job-boards.greenhouse.io/epickids/jobs/8221864003",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-12-02T00:44:04.558Z",
-   "last_checked_at": "2026-12-15T14:02:57.488Z"
+   "last_checked_at": "2026-12-17T02:04:18.063Z"
   },
   {
    "id": "d98299de-adae-4313-8a0f-f7cb7010df39",
@@ -938,7 +938,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/f48eefac-a6f1-4fdf-9480-96ce03aecd29/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-11-30T19:58:08.948Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "576792df-8c5a-4db4-ae55-160de7114db9",
@@ -971,7 +971,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/6e0f6446-d94b-41fc-bca0-beab9537b10f/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-11-27T07:53:33.303Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "83248e1e-32f4-4d15-a8f8-79269dacf585",
@@ -1040,7 +1040,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/278021bd-2d8b-4390-9e1f-8e3322dfb221/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-11-26T07:51:48.130Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "fb0ac57f-ceec-4922-a3da-07d090fbc410",
@@ -1058,6 +1058,24 @@
    "last_checked_at": "2026-12-16T08:55:10.473Z"
   },
   {
+   "id": "987e1eab-f64d-40f4-b6d0-56b641b9c1e4",
+   "title": "Senior Machine Learning Engineer – Verve for Advertisers (VFA)",
+   "company": "Verve",
+   "location": "Worldwide - remote",
+   "eligibility": "worldwide",
+   "eligibility_text": "Worldwide, as stated by the employer",
+   "role": {
+    "slug": "machine-learning-engineer",
+    "label": "Machine learning engineer"
+   },
+   "posted_date": "2026-11-25",
+   "roliva_url": "https://rolivajobs.com/jobs/senior-machine-learning-engineer-verve-for-advertisers-vfa-verve-987e1eab-f64d-40f4-b6d0-56b641b9c1e4",
+   "apply_url": "https://job-boards.greenhouse.io/verve/jobs/8958270002",
+   "source_ats": "greenhouse",
+   "first_seen_at": "2026-11-26T21:25:31.888Z",
+   "last_checked_at": "2026-12-16T22:48:36.140Z"
+  },
+  {
    "id": "2c5b7b90-b8a7-4e09-8a89-9442d65b6f6f",
    "title": "Content Support Analyst II",
    "company": "AlphaSense",
@@ -1070,7 +1088,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8959765002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-11-24T11:36:35.076Z",
-   "last_checked_at": "2026-12-15T13:10:21.187Z"
+   "last_checked_at": "2026-12-17T01:12:40.194Z"
   },
   {
    "id": "7d66e103-bed4-4709-8197-ccb24703ed91",
@@ -1085,7 +1103,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasenseindia/jobs/8958236002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-11-24T16:35:04.066Z",
-   "last_checked_at": "2026-12-15T17:15:32.655Z"
+   "last_checked_at": "2026-12-17T05:16:30.262Z"
   },
   {
    "id": "abfa0e7e-d81e-448f-9383-650ad1ed2d40",
@@ -1103,7 +1121,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasenseindia/jobs/8769853002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-11-24T16:35:04.066Z",
-   "last_checked_at": "2026-12-15T17:15:32.655Z"
+   "last_checked_at": "2026-12-17T05:16:30.262Z"
   },
   {
    "id": "112cd957-e8a4-4940-a6f9-218b0480a81b",
@@ -1136,7 +1154,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasenseindia/jobs/8507198002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-11-24T04:34:37.253Z",
-   "last_checked_at": "2026-12-15T05:14:57.868Z"
+   "last_checked_at": "2026-12-16T17:16:15.212Z"
   },
   {
    "id": "58055148-d702-4208-aa64-e0d6d467f22f",
@@ -1154,7 +1172,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/03c20542-a178-4162-89f2-8feccd658d82/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-11-23T19:48:53.840Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "c07be3e0-dd76-46a2-a158-a0383ed97f91",
@@ -1169,7 +1187,7 @@
    "apply_url": "https://ensono.com/company/careers/jobs-board/?gh_jid=4748479005",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-11-20T07:38:36.101Z",
-   "last_checked_at": "2026-12-16T08:52:07.776Z"
+   "last_checked_at": "2026-12-16T20:52:30.795Z"
   },
   {
    "id": "3eef76f4-a5f2-43ab-84f1-a73d903ed720",
@@ -1205,7 +1223,7 @@
    "apply_url": "https://jobs.ashbyhq.com/imagineart/2f630f8b-73aa-4e73-a1ee-c0c946189c60/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-11-20T03:52:31.602Z",
-   "last_checked_at": "2026-12-15T16:58:12.250Z"
+   "last_checked_at": "2026-12-17T04:59:18.636Z"
   },
   {
    "id": "4004d8a6-5645-4124-baa8-1ef91a3e6106",
@@ -1239,21 +1257,6 @@
    "source_ats": "ashby",
    "first_seen_at": "2026-11-18T20:36:45.484Z",
    "last_checked_at": "2026-12-15T21:49:25.806Z"
-  },
-  {
-   "id": "59db648f-f166-4114-8937-081405ba0e66",
-   "title": "Production Artist - Branded Merchandise & Apparel",
-   "company": "Fresh Prints",
-   "location": "India (Remote)",
-   "eligibility": "india",
-   "eligibility_text": "India named by the employer",
-   "role": null,
-   "posted_date": "2026-11-18",
-   "roliva_url": "https://rolivajobs.com/jobs/production-artist-branded-merchandise-apparel-fresh-prints-59db648f-f166-4114-8937-081405ba0e66",
-   "apply_url": "https://job-boards.greenhouse.io/freshprints/jobs/6264431004",
-   "source_ats": "greenhouse",
-   "first_seen_at": "2026-11-19T02:44:18.069Z",
-   "last_checked_at": "2026-12-14T16:25:53.796Z"
   },
   {
    "id": "044adb8f-c1e1-47b5-b0ca-38adad78ef6f",
@@ -1346,7 +1349,7 @@
    "apply_url": "https://syndigo.com/open-positions/?gh_jid=6248623004",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-11-12T11:29:59.736Z",
-   "last_checked_at": "2026-12-15T13:20:24.890Z"
+   "last_checked_at": "2026-12-17T01:21:52.769Z"
   },
   {
    "id": "0a7558b2-15c5-416d-9a52-a13eec55f146",
@@ -1463,7 +1466,7 @@
    "apply_url": "https://job-boards.greenhouse.io/turing/jobs/6241507004",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-11-11T05:33:10.517Z",
-   "last_checked_at": "2026-12-15T18:50:52.235Z"
+   "last_checked_at": "2026-12-17T06:51:21.082Z"
   },
   {
    "id": "ab1f6ad1-c25e-4d42-8756-60759cb42a94",
@@ -1496,7 +1499,7 @@
    "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8829837002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-11-09T07:34:03.879Z",
-   "last_checked_at": "2026-12-15T08:57:03.533Z"
+   "last_checked_at": "2026-12-16T20:58:35.911Z"
   },
   {
    "id": "e8370a7e-238c-4c4f-a2b0-a0ea1adabd0e",
@@ -1511,7 +1514,7 @@
    "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8355804",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-11-06T08:40:03.916Z",
-   "last_checked_at": "2026-12-15T22:52:11.500Z"
+   "last_checked_at": "2026-12-16T22:53:45.754Z"
   },
   {
    "id": "b7327381-d41e-4da6-bb9e-1b1718d3c071",
@@ -1529,7 +1532,7 @@
    "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-11-05T20:39:00.832Z",
-   "last_checked_at": "2026-12-15T22:52:11.500Z"
+   "last_checked_at": "2026-12-16T22:53:45.754Z"
   },
   {
    "id": "a23a99a6-b4ce-417a-b786-d8012fca3528",
@@ -1565,7 +1568,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/ec11cca8-6c38-4ab0-bf5d-7f1d20e3caee/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-11-03T07:24:04.225Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "bfae2898-49e3-4f59-b89d-244480d3b601",
@@ -1583,7 +1586,7 @@
    "apply_url": "https://job-boards.greenhouse.io/epickids/jobs/8163295003",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-11-03T00:08:51.080Z",
-   "last_checked_at": "2026-12-15T14:02:57.488Z"
+   "last_checked_at": "2026-12-17T02:04:18.063Z"
   },
   {
    "id": "44da42cc-4cdf-42a5-9cfc-4fa88f346b78",
@@ -1598,7 +1601,7 @@
    "apply_url": "https://jobs.ashbyhq.com/imagineart/900fdc22-08ee-4803-bd4f-a03f2f691276/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-11-02T15:06:18.457Z",
-   "last_checked_at": "2026-12-15T16:58:12.250Z"
+   "last_checked_at": "2026-12-17T04:59:18.636Z"
   },
   {
    "id": "61fd7581-4040-455c-8326-d71caaa34b88",
@@ -1634,25 +1637,7 @@
    "apply_url": "https://jobs.ashbyhq.com/kantiv/09204463-408e-4673-9ce7-82c22741497d/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-30T11:08:22.095Z",
-   "last_checked_at": "2026-12-15T13:09:19.915Z"
-  },
-  {
-   "id": "ecf85ddf-62e4-4720-8d31-af31477ca721",
-   "title": "Sr. Product Analyst – Lead Generation",
-   "company": "HighLevel",
-   "location": "India",
-   "eligibility": "india",
-   "eligibility_text": "India named by the employer",
-   "role": {
-    "slug": "data-analyst",
-    "label": "Data analyst"
-   },
-   "posted_date": "2026-10-29",
-   "roliva_url": "https://rolivajobs.com/jobs/sr-product-analyst-lead-generation-highlevel-ecf85ddf-62e4-4720-8d31-af31477ca721",
-   "apply_url": "https://jobs.lever.co/gohighlevel/1a1bbff3-3cbd-4e9d-9c5d-8fce01be5e3d/apply",
-   "source_ats": "lever",
-   "first_seen_at": "2026-10-30T19:19:23.481Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-17T01:11:37.201Z"
   },
   {
    "id": "0c19dbda-7790-4ac1-9be7-0e747fb92fb4",
@@ -1685,7 +1670,7 @@
    "apply_url": "https://job-boards.greenhouse.io/turing/jobs/6218247004",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-30T04:53:22.670Z",
-   "last_checked_at": "2026-12-15T06:49:55.157Z"
+   "last_checked_at": "2026-12-16T18:51:13.409Z"
   },
   {
    "id": "1b188d3e-cdcb-4ada-9473-154b563794f3",
@@ -1703,7 +1688,7 @@
    "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8887401002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-28T19:19:59.747Z",
-   "last_checked_at": "2026-12-15T08:57:03.533Z"
+   "last_checked_at": "2026-12-16T20:58:35.911Z"
   },
   {
    "id": "18670085-414e-4846-b9f7-5f8cfea3895c",
@@ -1748,7 +1733,7 @@
    "apply_url": "https://job-boards.greenhouse.io/insurityindia/jobs/4456447009",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-28T02:34:04.928Z",
-   "last_checked_at": "2026-12-15T16:55:13.885Z"
+   "last_checked_at": "2026-12-17T04:56:16.837Z"
   },
   {
    "id": "118ff5c4-6c1c-4f9a-811e-ed6313b771c5",
@@ -1781,7 +1766,7 @@
    "apply_url": "https://jobs.ashbyhq.com/loopio/544b05d8-864d-4efb-aa42-acf0ab55abed/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-28T08:27:11.779Z",
-   "last_checked_at": "2026-12-15T10:49:05.769Z"
+   "last_checked_at": "2026-12-16T22:49:37.263Z"
   },
   {
    "id": "bbea38bd-32b5-430f-b9c1-dce3f6c8d9f5",
@@ -1826,7 +1811,7 @@
    "apply_url": "https://jobs.ashbyhq.com/atlan/c6bb032c-6ac8-4b59-915c-d59b6f3a86f8/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-26T14:14:35.593Z",
-   "last_checked_at": "2026-12-15T16:26:51.004Z"
+   "last_checked_at": "2026-12-17T04:28:01.767Z"
   },
   {
    "id": "f4a5f801-36f0-442a-8112-884f20adeb3e",
@@ -1856,7 +1841,7 @@
    "apply_url": "https://job-boards.greenhouse.io/labelbox/jobs/5275455007",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-26T20:21:06.922Z",
-   "last_checked_at": "2026-12-15T10:22:48.657Z"
+   "last_checked_at": "2026-12-16T22:24:25.962Z"
   },
   {
    "id": "08a4f5d8-e9cb-465e-8773-c95920d701f2",
@@ -1874,7 +1859,7 @@
    "apply_url": "https://boards.greenhouse.io/neo4j/jobs/4724599006?gh_jid=4724599006",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-26T09:53:20.539Z",
-   "last_checked_at": "2026-12-15T12:58:10.503Z"
+   "last_checked_at": "2026-12-17T01:00:26.398Z"
   },
   {
    "id": "ba865a1d-9aab-457e-bbdc-c243fc1b5301",
@@ -1904,7 +1889,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/bef12ecf-8d42-4c51-89a4-08ece9f3d82f/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-10-24T07:11:06.935Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "9f119a68-9eb5-4011-ab5a-9ed9c7f15faa",
@@ -1922,7 +1907,7 @@
    "apply_url": "https://jobs.ashbyhq.com/atlan/20fe5046-b287-40f6-990f-842ad75526e5/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-08T09:19:44.253Z",
-   "last_checked_at": "2026-12-15T16:26:51.004Z"
+   "last_checked_at": "2026-12-17T04:28:01.767Z"
   },
   {
    "id": "cdd92d51-0304-40cc-a062-3d13df65e30e",
@@ -1958,7 +1943,7 @@
    "apply_url": "https://careers.airbnb.com/positions/8312713?gh_jid=8312713",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-22T19:10:52.965Z",
-   "last_checked_at": "2026-12-15T08:58:04.490Z"
+   "last_checked_at": "2026-12-16T20:59:36.238Z"
   },
   {
    "id": "46d0d135-084f-4151-9b1b-69f69c122adb",
@@ -1973,7 +1958,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/bdee3ec1-c487-4195-b80b-efc4acf0d87e/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-22T19:59:27.431Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "7937cd7a-e533-417f-bbc6-9aca74ad3026",
@@ -1991,7 +1976,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/de899a79-e7e0-4650-8356-08a5d95b4198/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-10-22T19:08:26.352Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "6d69a42e-882b-45ae-b3ed-048524b0aa77",
@@ -2009,7 +1994,7 @@
    "apply_url": "https://jobs.ashbyhq.com/loopio/28b76abd-b206-45cc-b23c-b09cb13c87e1/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-21T20:09:29.412Z",
-   "last_checked_at": "2026-12-15T10:49:05.769Z"
+   "last_checked_at": "2026-12-16T22:49:37.263Z"
   },
   {
    "id": "383e12d2-8f7c-4d40-8333-1c13aa7ffe1a",
@@ -2024,7 +2009,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/a23db406-e891-40f6-b013-2cbfb4b704df/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-19T18:25:36.915Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "fcf08348-abeb-4a0b-9145-b95aa5039cfd",
@@ -2039,7 +2024,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/744c99a7-6fd1-4559-b1f6-4b134a625fa7/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-19T18:25:36.915Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "7931ea63-54e3-4fb4-89ee-c581eb63e6ea",
@@ -2054,7 +2039,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/8e7c18fc-7a09-4c0f-83af-d2e1d1572b45/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-19T18:25:36.915Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "8e510645-812f-491f-ac13-1055f18169fe",
@@ -2069,7 +2054,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/18bc8810-16e6-4ee7-8bd2-6b0d1bbef963/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-19T18:25:36.915Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "41502a57-42ac-45e1-814a-248ac465572d",
@@ -2084,7 +2069,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/1d7aefc9-cd0b-43e5-86d5-158b8902c5d7/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-19T18:25:36.915Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "7637323f-5c82-4e48-9d5f-045bf76fceef",
@@ -2099,7 +2084,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/350c42fd-bfb3-483a-b0e6-4861f0d81fe5/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-19T18:25:36.915Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "c36898a3-f09c-46a3-8f92-772a26e79ff0",
@@ -2114,7 +2099,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/2accfded-9a2d-4850-b267-917c81f9d523/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-19T18:25:36.915Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "103d33d2-a0bc-402e-b492-68c63903497a",
@@ -2129,7 +2114,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/8f4a50aa-5fbe-4337-951e-d8efdfd9e61f/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-19T18:25:36.915Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "70f1b8d4-8e7e-464c-acda-502610e0423b",
@@ -2144,7 +2129,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/b7848b44-d95c-4588-a496-b2f01d1c760a/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-19T18:25:36.915Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "197587af-60b5-4201-85dd-27f9db8bc11b",
@@ -2162,7 +2147,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/8f1a4314-7b11-4092-932c-d43144f66171/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-19T18:25:36.915Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "8ef00efe-28ca-48ef-b3d1-4525df27116e",
@@ -2177,7 +2162,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/6152af89-34f9-47a7-902c-7a23c2fe7b75/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-19T18:25:36.915Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "f0635216-90b8-4061-8bef-fabd53808207",
@@ -2192,7 +2177,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/f9f0271b-a054-4c62-868f-68463dc4b2d5/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-19T18:25:36.915Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "8381c831-d177-44d0-8548-4c450258de54",
@@ -2207,7 +2192,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/5e296c09-27d9-46d6-afb1-79886c624d65/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-19T18:25:36.915Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "e30f6d64-e272-45b8-900e-5d8faa69891a",
@@ -2222,7 +2207,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/68ed4627-136f-4350-952f-395e7cd30754/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-19T18:25:36.915Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "882a624f-850e-4063-9d1d-251f1084cb11",
@@ -2270,7 +2255,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/30e5e3c1-c7e6-49fc-8598-2fd10b937ce0/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-10-19T17:04:43.573Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "0f15d57f-34e3-448a-bfd9-b06152dfe9e5",
@@ -2300,7 +2285,7 @@
    "apply_url": "https://jobs.ashbyhq.com/emergence/c68be10a-ee76-49c3-9ed0-66243dfaa0e2/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-16T14:46:09.996Z",
-   "last_checked_at": "2026-12-15T17:09:23.016Z"
+   "last_checked_at": "2026-12-17T05:10:27.628Z"
   },
   {
    "id": "4c186e11-5027-4cef-9c71-7b227eab156b",
@@ -2318,7 +2303,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/9fe6cd8e-85ac-41ed-8c20-fe2a947a5f47/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-10-17T05:02:24.721Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "3adf6011-10c2-4dfa-b760-62b8ae642e76",
@@ -2369,7 +2354,7 @@
    "apply_url": "https://jobs.ashbyhq.com/Level-AI/6e82c193-d557-4ba3-a30b-66ddd0ae1454/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-16T02:48:53.336Z",
-   "last_checked_at": "2026-12-15T05:23:04.506Z"
+   "last_checked_at": "2026-12-16T17:24:19.447Z"
   },
   {
    "id": "5460d10a-a60e-4f69-8f9c-d5ab1dc3319d",
@@ -2387,7 +2372,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/ff1b1484-a414-4d3a-9a94-d1a542eb7c08/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-10-13T09:44:40.302Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "7f180e28-27d4-4e35-82ab-230839cb2f54",
@@ -2420,7 +2405,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8881638002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-10T05:47:54.597Z",
-   "last_checked_at": "2026-12-15T13:10:21.187Z"
+   "last_checked_at": "2026-12-17T01:12:40.194Z"
   },
   {
    "id": "b23193d9-79af-49c1-8c77-7c460ce5da8f",
@@ -2438,7 +2423,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasenseindia/jobs/8821396002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-10T05:59:31.383Z",
-   "last_checked_at": "2026-12-15T17:15:32.655Z"
+   "last_checked_at": "2026-12-17T05:16:30.262Z"
   },
   {
    "id": "9f0c31fd-4b1c-47b8-854f-5f14db0829ad",
@@ -2474,7 +2459,7 @@
    "apply_url": "https://jobs.ashbyhq.com/Redis/80ff1298-ad88-4d77-95ca-b597f0d18e2b/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T07:43:50.189Z",
-   "last_checked_at": "2026-12-15T18:42:42.644Z"
+   "last_checked_at": "2026-12-17T06:43:15.916Z"
   },
   {
    "id": "9adb27d3-e9a9-4470-bab2-f1c45fa8bea4",
@@ -2510,7 +2495,7 @@
    "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-08T15:34:37.766Z",
-   "last_checked_at": "2026-12-15T22:52:11.500Z"
+   "last_checked_at": "2026-12-16T22:53:45.754Z"
   },
   {
    "id": "cf8cf6d8-7b7c-48f5-b4eb-8ea7ae3eb9cb",
@@ -2546,7 +2531,7 @@
    "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-08T15:34:37.766Z",
-   "last_checked_at": "2026-12-15T22:52:11.500Z"
+   "last_checked_at": "2026-12-16T22:53:45.754Z"
   },
   {
    "id": "b5069de5-b2df-4e77-bb36-4d469933d7e9",
@@ -2582,7 +2567,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/49e6048a-578a-4af3-a769-e40c0f3ebccd/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-10-07T09:14:06.531Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "8c43abe5-66d3-436d-993e-7457cbb27df0",
@@ -2597,7 +2582,7 @@
    "apply_url": "https://jobs.ashbyhq.com/ElevenLabs/356d08ba-6119-4c76-93ad-362ca7283569/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-04T20:59:37.216Z",
-   "last_checked_at": "2026-12-15T09:23:19.975Z"
+   "last_checked_at": "2026-12-16T21:24:52.604Z"
   },
   {
    "id": "1700cc52-8aa0-48e2-ba2c-c7a902ce7ac8",
@@ -2612,7 +2597,7 @@
    "apply_url": "https://jobs.ashbyhq.com/ElevenLabs/1713bfd7-a63b-4dd4-b6e7-b0b8b8560a4a/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-04T20:59:37.216Z",
-   "last_checked_at": "2026-12-15T09:23:19.975Z"
+   "last_checked_at": "2026-12-16T21:24:52.604Z"
   },
   {
    "id": "057fc3e0-6d85-422c-b242-55f9de51efa8",
@@ -2627,7 +2612,7 @@
    "apply_url": "https://jobs.ashbyhq.com/ElevenLabs/ef0a1e14-40ee-43d2-aab9-59fc9f6a4b8c/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-04T20:59:37.216Z",
-   "last_checked_at": "2026-12-15T09:23:19.975Z"
+   "last_checked_at": "2026-12-16T21:24:52.604Z"
   },
   {
    "id": "5e799e5b-ac64-434e-84c0-f3f5ce40c3cb",
@@ -2642,7 +2627,7 @@
    "apply_url": "https://jobs.ashbyhq.com/ElevenLabs/bd230a18-2ff4-493c-8555-8476bf7de0e4/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-04T20:59:37.216Z",
-   "last_checked_at": "2026-12-15T09:23:19.975Z"
+   "last_checked_at": "2026-12-16T21:24:52.604Z"
   },
   {
    "id": "db913391-d727-4297-a5c7-1172f3e19326",
@@ -2660,7 +2645,7 @@
    "apply_url": "https://job-boards.greenhouse.io/epickids/jobs/8013195003",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-10T06:11:48.928Z",
-   "last_checked_at": "2026-12-15T14:02:57.488Z"
+   "last_checked_at": "2026-12-17T02:04:18.063Z"
   },
   {
    "id": "44abca69-74d6-4983-918f-ef2d27b06fc3",
@@ -2693,7 +2678,7 @@
    "apply_url": "https://boards.greenhouse.io/6sense/jobs/8238331?gh_jid=8238331",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-11T00:49:07.549Z",
-   "last_checked_at": "2026-12-15T19:23:21.496Z"
+   "last_checked_at": "2026-12-17T07:24:35.222Z"
   },
   {
    "id": "4b92e9b9-97e9-48c4-b9b0-cad4d8f32650",
@@ -2711,7 +2696,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/f7a500e3-5307-4162-ad84-a495e71a3383/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-10-04T20:53:50.443Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "f117a3d1-f870-428f-b449-3f4595501f48",
@@ -2726,7 +2711,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/b75a9a20-1678-4915-aedc-16c9120039b1/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T02:19:48.250Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "a9c7df42-769e-4904-95d8-a1daa88cdd39",
@@ -2741,7 +2726,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/39d684ad-5d1a-4cd2-b3ce-bb85c7bdc5e5/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T02:19:48.250Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "c13b412a-6fc3-44a3-97ac-806cd8596713",
@@ -2756,7 +2741,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/a6a22d35-afde-49fa-bb60-d80c96488440/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T02:19:48.250Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "1c265b81-bbfc-4330-aa7b-b3d7551a60b4",
@@ -2771,7 +2756,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/01935c27-3bd4-48f1-9479-74625ac74f0c/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T02:19:48.250Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "ae3b943b-8970-416f-b908-6ace28d89f16",
@@ -2789,7 +2774,7 @@
    "apply_url": "https://jobs.ashbyhq.com/Level-AI/f74416b1-c490-4631-bbf8-71d9d80468f2/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T00:56:08.133Z",
-   "last_checked_at": "2026-12-15T05:23:04.506Z"
+   "last_checked_at": "2026-12-16T17:24:19.447Z"
   },
   {
    "id": "4590eaa5-0d8c-4430-baa4-03645bcc0ce9",
@@ -2804,7 +2789,7 @@
    "apply_url": "https://jobs.lever.co/lyrahealth/1f2fdbee-38b4-4427-8d8e-1ef70d16ad17/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-10-11T08:17:10.327Z",
-   "last_checked_at": "2026-12-15T10:59:10.723Z"
+   "last_checked_at": "2026-12-16T23:00:53.988Z"
   },
   {
    "id": "0e9eac08-e7e7-46fc-a396-526504c007e7",
@@ -2819,7 +2804,7 @@
    "apply_url": "https://jobs.ashbyhq.com/versemedical/c303b88a-c68e-4c05-8ef3-3a639c36b40b/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-10T06:10:58.189Z",
-   "last_checked_at": "2026-12-15T10:57:07.351Z"
+   "last_checked_at": "2026-12-16T22:58:46.876Z"
   },
   {
    "id": "1ade2a14-e695-487e-abd5-6cf07030614f",
@@ -2888,7 +2873,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/2ed5358c-1960-4063-a0ea-f5ae4207c426/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-10-04T20:53:50.443Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "ca37f791-3273-4d79-a756-f9a31690681f",
@@ -2939,7 +2924,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/5b51c71b-a61e-41e4-82e3-7fa4deb2678a/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-10-06T15:02:49.772Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "a49cc1bd-0595-45b2-8dbc-c64f0350d110",
@@ -2957,7 +2942,7 @@
    "apply_url": "https://job-boards.eu.greenhouse.io/valtech/jobs/4982533101",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-10T17:59:12.861Z",
-   "last_checked_at": "2026-12-15T13:07:19.474Z"
+   "last_checked_at": "2026-12-17T01:09:32.862Z"
   },
   {
    "id": "a4b0555b-df58-421d-bd2a-746af39abead",
@@ -2972,7 +2957,7 @@
    "apply_url": "https://www.wiz.io/careers/job/4714932006/:title?gh_jid=4714932006",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-11T12:13:04.826Z",
-   "last_checked_at": "2026-12-15T14:53:33.398Z"
+   "last_checked_at": "2026-12-17T02:54:52.315Z"
   },
   {
    "id": "c2261b1c-bf9b-427d-8691-c90a88b9050a",
@@ -3023,7 +3008,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/afea98b1-aede-481c-b27d-2cb88dc325b4/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-10-04T20:53:50.443Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "bc09675a-08a5-4ddc-9b47-13ead8c32a27",
@@ -3038,7 +3023,7 @@
    "apply_url": "https://job-boards.greenhouse.io/phizenix/jobs/5428995008",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-11T11:46:33.426Z",
-   "last_checked_at": "2026-12-15T06:38:46.084Z"
+   "last_checked_at": "2026-12-16T18:40:07.279Z"
   },
   {
    "id": "bacf5694-3750-4940-a13e-edb050aa51da",
@@ -3053,7 +3038,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8813482002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-10T05:47:54.597Z",
-   "last_checked_at": "2026-12-15T13:10:21.187Z"
+   "last_checked_at": "2026-12-17T01:12:40.194Z"
   },
   {
    "id": "fe7bc4d7-43cf-4326-9cf4-2c2d441245e3",
@@ -3068,7 +3053,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasenseindia/jobs/8813112002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-10T05:59:31.383Z",
-   "last_checked_at": "2026-12-15T17:15:32.655Z"
+   "last_checked_at": "2026-12-17T05:16:30.262Z"
   },
   {
    "id": "30c5b56f-99f3-46ff-9170-835ca2acc940",
@@ -3143,7 +3128,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/9ad2b90a-4f0b-4848-8473-e346416693f2/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T02:19:48.250Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "22453ba3-b3e7-4515-bfb0-56cf1b7c8809",
@@ -3158,7 +3143,7 @@
    "apply_url": "https://jobs.ashbyhq.com/gratia/2bfa0434-6f85-4bf2-a25d-6b8d88d15d62/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T07:57:24.337Z",
-   "last_checked_at": "2026-12-15T14:36:20.663Z"
+   "last_checked_at": "2026-12-17T02:37:40.247Z"
   },
   {
    "id": "cbb8b9db-5c5d-4b77-b583-6b9fac9bdf8b",
@@ -3227,7 +3212,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasenseindia/jobs/8782988002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-10T05:59:31.383Z",
-   "last_checked_at": "2026-12-15T17:15:32.655Z"
+   "last_checked_at": "2026-12-17T05:16:30.262Z"
   },
   {
    "id": "e90e57cb-c49a-49e5-b521-7f8567531167",
@@ -3272,7 +3257,7 @@
    "apply_url": "https://jobs.ashbyhq.com/savvymoney/f643425c-f303-45b9-9643-5ca1862fe409/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-10T06:07:19.789Z",
-   "last_checked_at": "2026-12-15T09:45:29.402Z"
+   "last_checked_at": "2026-12-16T21:47:06.143Z"
   },
   {
    "id": "c05c4652-b644-4f9f-a89b-035cd90f9d36",
@@ -3287,7 +3272,7 @@
    "apply_url": "https://job-boards.eu.greenhouse.io/valtech/jobs/4958941101",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-10T17:59:12.861Z",
-   "last_checked_at": "2026-12-15T13:07:19.474Z"
+   "last_checked_at": "2026-12-17T01:09:32.862Z"
   },
   {
    "id": "dad36f77-5113-4eb9-b500-da40e615f309",
@@ -3305,7 +3290,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/4313ec17-52ae-46a7-8cad-ff9c53c7e826/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-10-04T20:53:50.443Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "89689f68-b116-4660-a821-324fb48a2188",
@@ -3320,7 +3305,7 @@
    "apply_url": "https://jobs.ashbyhq.com/axelera/eab3ca32-1b9e-4425-8162-1eeebd7a260b/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T08:05:41.888Z",
-   "last_checked_at": "2026-12-15T10:48:04.085Z"
+   "last_checked_at": "2026-12-16T22:49:37.343Z"
   },
   {
    "id": "30b8fc3c-7c6b-4cfe-8ece-09968800ec80",
@@ -3335,7 +3320,7 @@
    "apply_url": "https://jobs.ashbyhq.com/kong/b435e044-45ab-4395-a681-24131c63ca0e/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-04T20:52:56.338Z",
-   "last_checked_at": "2026-12-15T02:25:57.010Z"
+   "last_checked_at": "2026-12-16T14:27:25.232Z"
   },
   {
    "id": "0a54f9f7-8bdb-439c-b381-6c8b58e196c7",
@@ -3353,7 +3338,7 @@
    "apply_url": "https://jobs.ashbyhq.com/clickhouse/f038a7b6-2329-4d27-aeca-7c93fdb043c8/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T07:58:25.691Z",
-   "last_checked_at": "2026-12-15T16:27:52.819Z"
+   "last_checked_at": "2026-12-17T04:29:02.529Z"
   },
   {
    "id": "aa60f68e-5c43-4cdf-9d73-680e9e2b01cf",
@@ -3407,7 +3392,7 @@
    "apply_url": "https://jobs.ashbyhq.com/Level-AI/5ca9dc53-e801-4891-81ad-6f7b863fed1b/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T00:56:08.133Z",
-   "last_checked_at": "2026-12-15T05:23:04.506Z"
+   "last_checked_at": "2026-12-16T17:24:19.447Z"
   },
   {
    "id": "c02f0813-b9c4-46b4-a950-5c1821950068",
@@ -3422,7 +3407,7 @@
    "apply_url": "https://bitwarden.com/careers/7867093003/?gh_jid=7867093003",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-11-09T20:59:27.031Z",
-   "last_checked_at": "2026-12-15T10:50:06.452Z"
+   "last_checked_at": "2026-12-16T22:51:45.342Z"
   },
   {
    "id": "9099c7f9-ca88-4a80-9fea-72e3e7bae469",
@@ -3437,7 +3422,7 @@
    "apply_url": "https://jobs.ashbyhq.com/ElevenLabs/e2bc0a9f-15b5-49a1-a796-2dc9b2f5b7ac/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-11-13T20:17:50.770Z",
-   "last_checked_at": "2026-12-15T09:23:19.975Z"
+   "last_checked_at": "2026-12-16T21:24:52.604Z"
   },
   {
    "id": "06f0128c-2d5c-48e6-b143-c71893de1ebe",
@@ -3485,7 +3470,7 @@
    "apply_url": "https://jobs.ashbyhq.com/imagineart/8c508ce3-ef15-473e-8a55-42e2f23432d7/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T08:00:52.939Z",
-   "last_checked_at": "2026-12-15T16:58:12.250Z"
+   "last_checked_at": "2026-12-17T04:59:18.636Z"
   },
   {
    "id": "4d2c2670-16d8-48fb-bb25-a7437fd7f0f4",
@@ -3518,7 +3503,7 @@
    "apply_url": "https://jobs.ashbyhq.com/aptura/8abe1637-f88f-41fe-ad7f-eea38683e5be/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T02:19:48.250Z",
-   "last_checked_at": "2026-12-15T09:48:30.537Z"
+   "last_checked_at": "2026-12-16T21:50:07.795Z"
   },
   {
    "id": "f4bee7d1-62a6-4c71-8605-9b78ab580144",
@@ -3536,7 +3521,7 @@
    "apply_url": "https://job-boards.greenhouse.io/epickids/jobs/7866414003",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-10T06:11:48.928Z",
-   "last_checked_at": "2026-12-15T14:02:57.488Z"
+   "last_checked_at": "2026-12-17T02:04:18.063Z"
   },
   {
    "id": "c25d2637-2e9d-405a-8bc7-ffc9f7390151",
@@ -3554,7 +3539,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/13cbdf7e-ec82-4a0f-aec1-3bc55add776d/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-10-04T20:53:50.443Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "79d49674-dfe6-4b70-b300-62388edc21e5",
@@ -3572,7 +3557,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/1690c983-943c-4eb9-b9dc-0fef04118442/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-10-04T20:53:50.443Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "fe561ff4-e4ab-45f8-b817-ee58520054f0",
@@ -3608,7 +3593,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/7d3eed7a-fbd5-4ec2-a087-890300efaf6a/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-10-04T20:53:50.443Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "4718bca3-fc5d-4034-820e-c20c803e9fce",
@@ -3626,7 +3611,7 @@
    "apply_url": "https://jobs.ashbyhq.com/Level-AI/8f2dfd8d-768c-45af-8fda-1fd808f140b8/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T00:56:08.133Z",
-   "last_checked_at": "2026-12-15T05:23:04.506Z"
+   "last_checked_at": "2026-12-16T17:24:19.447Z"
   },
   {
    "id": "f59279d4-2639-44a6-b6ce-6be74df05f2c",
@@ -3644,7 +3629,7 @@
    "apply_url": "https://jobs.ashbyhq.com/Level-AI/deb858bd-66a3-40b6-8cc2-5cc493d5bb37/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T00:56:08.133Z",
-   "last_checked_at": "2026-12-15T05:23:04.506Z"
+   "last_checked_at": "2026-12-16T17:24:19.447Z"
   },
   {
    "id": "b8fdd224-0162-4644-a66a-69d72f7dc984",
@@ -3662,7 +3647,7 @@
    "apply_url": "https://jobs.ashbyhq.com/Level-AI/73fe922e-7a59-477f-b343-4c79db0c9a0c/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T00:56:08.133Z",
-   "last_checked_at": "2026-12-15T17:23:36.467Z"
+   "last_checked_at": "2026-12-17T05:24:32.688Z"
   },
   {
    "id": "46a17707-53c5-497a-81b6-3bfb57e6428a",
@@ -3680,7 +3665,7 @@
    "apply_url": "https://jobs.ashbyhq.com/Level-AI/88ae7a53-dc09-43a4-94d8-4a9f792e5926/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T00:56:08.133Z",
-   "last_checked_at": "2026-12-15T05:23:04.506Z"
+   "last_checked_at": "2026-12-16T17:24:19.447Z"
   },
   {
    "id": "40d66f91-54d1-4c0c-9953-a3fbce9c6b0a",
@@ -3698,7 +3683,7 @@
    "apply_url": "https://jobs.ashbyhq.com/Level-AI/ca929224-a050-487e-85c3-72969ad935ea/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T00:56:08.133Z",
-   "last_checked_at": "2026-12-15T05:23:04.506Z"
+   "last_checked_at": "2026-12-16T17:24:19.447Z"
   },
   {
    "id": "df408a6c-66e8-4769-b63e-5a0068c4b4aa",
@@ -3713,7 +3698,7 @@
    "apply_url": "https://jobs.ashbyhq.com/clickhouse/68a6a77c-f289-474f-987c-42bea4faca40/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T07:58:25.691Z",
-   "last_checked_at": "2026-12-15T16:27:52.819Z"
+   "last_checked_at": "2026-12-17T04:29:02.529Z"
   },
   {
    "id": "ac1222f5-65d0-43e3-943c-954f34e90c76",
@@ -3746,7 +3731,7 @@
    "apply_url": "https://jobs.ashbyhq.com/neara/6f78f6e6-203f-4f8f-99c6-05ba9d22d458/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T07:54:15.025Z",
-   "last_checked_at": "2026-12-15T10:52:06.926Z"
+   "last_checked_at": "2026-12-16T22:53:45.564Z"
   },
   {
    "id": "8f0df670-6d06-4593-a1f3-6425a384f980",
@@ -3776,7 +3761,7 @@
    "apply_url": "https://job-boards.greenhouse.io/freshprints/jobs/6130499004",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-11-19T14:44:41.520Z",
-   "last_checked_at": "2026-12-15T04:26:20.958Z"
+   "last_checked_at": "2026-12-16T16:27:39.726Z"
   },
   {
    "id": "1b54caf0-961e-4d7f-a111-24a1f8c04565",
@@ -3878,7 +3863,7 @@
    "apply_url": "https://job-boards.greenhouse.io/connectwise/jobs/4716532005",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-11T01:21:38.375Z",
-   "last_checked_at": "2026-12-15T08:26:46.302Z"
+   "last_checked_at": "2026-12-16T20:28:16.055Z"
   },
   {
    "id": "7586c77f-0cc5-4621-a130-bab688b7cd31",
@@ -3893,7 +3878,7 @@
    "apply_url": "https://jobs.ashbyhq.com/SigNoz/f4273207-6f44-40cc-81b0-b1d8b288dc45/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-10T05:57:27.364Z",
-   "last_checked_at": "2026-12-15T07:22:10.752Z"
+   "last_checked_at": "2026-12-16T19:23:32.120Z"
   },
   {
    "id": "a0d94eb7-5796-42f7-9859-b820d7d3a62b",
@@ -3908,7 +3893,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8626122002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-10T05:47:54.597Z",
-   "last_checked_at": "2026-12-15T13:10:21.187Z"
+   "last_checked_at": "2026-12-17T01:12:40.194Z"
   },
   {
    "id": "01cd5551-96e3-447a-9aba-83d568c50153",
@@ -3923,7 +3908,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasenseindia/jobs/8623141002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-10T05:59:31.383Z",
-   "last_checked_at": "2026-12-15T17:15:32.655Z"
+   "last_checked_at": "2026-12-17T05:16:30.262Z"
   },
   {
    "id": "e76cc99f-d151-4ac4-bb76-702006cbfa6e",
@@ -3956,21 +3941,6 @@
    "last_checked_at": "2026-12-16T11:23:33.707Z"
   },
   {
-   "id": "9e6242d3-3cd9-482c-a44a-f954657c2ffc",
-   "title": "Sr.SDE - Workflow AI",
-   "company": "HighLevel",
-   "location": "India",
-   "eligibility": "india",
-   "eligibility_text": "India named by the employer",
-   "role": null,
-   "posted_date": "2026-07-07",
-   "roliva_url": "https://rolivajobs.com/jobs/sr-sde-workflow-ai-highlevel-9e6242d3-3cd9-482c-a44a-f954657c2ffc",
-   "apply_url": "https://jobs.lever.co/gohighlevel/8529412e-dd5e-4e04-b0af-0c980f16c623/apply",
-   "source_ats": "lever",
-   "first_seen_at": "2026-10-04T20:53:50.443Z",
-   "last_checked_at": "2026-12-14T20:53:53.151Z"
-  },
-  {
    "id": "c10f03a0-f3ec-4913-af72-659db07a20f0",
    "title": "Marketing Partnership Manager",
    "company": "BTSE",
@@ -4001,7 +3971,7 @@
    "apply_url": "https://job-boards.greenhouse.io/connectwise/jobs/4707883005",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-11T01:21:38.375Z",
-   "last_checked_at": "2026-12-15T08:26:46.302Z"
+   "last_checked_at": "2026-12-16T20:28:16.055Z"
   },
   {
    "id": "5d196deb-6534-4f46-bd5a-ad9f666ec65a",
@@ -4037,7 +4007,7 @@
    "apply_url": "https://jobs.ashbyhq.com/SigNoz/d8fd6b52-8499-4dad-9903-f231e39c996d/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-10T05:57:27.364Z",
-   "last_checked_at": "2026-12-15T07:22:10.752Z"
+   "last_checked_at": "2026-12-16T19:23:32.120Z"
   },
   {
    "id": "e25032f2-2972-44dc-9354-55ff5f07a428",
@@ -4055,7 +4025,7 @@
    "apply_url": "https://jobs.ashbyhq.com/SigNoz/ea04f41f-62c2-40a2-996f-6d7389d80124/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-10T05:57:27.364Z",
-   "last_checked_at": "2026-12-15T07:22:10.752Z"
+   "last_checked_at": "2026-12-16T19:23:32.120Z"
   },
   {
    "id": "d8cb9553-68c6-444b-9397-d7e5f26426de",
@@ -4073,7 +4043,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/b3553b34-22d5-414c-81a0-ef7f2d627259/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-10-04T20:53:50.443Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "b7101ace-d0d8-4b58-844c-45b0f603711e",
@@ -4103,7 +4073,7 @@
    "apply_url": "https://jobs.ashbyhq.com/SigNoz/3b07b93a-aa97-4a4e-8b12-7c9c3273cf8c/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-10T05:57:27.364Z",
-   "last_checked_at": "2026-12-15T07:22:10.752Z"
+   "last_checked_at": "2026-12-16T19:23:32.120Z"
   },
   {
    "id": "c8aadde7-a3f7-4218-93d9-26a968e8f805",
@@ -4121,7 +4091,7 @@
    "apply_url": "https://jobs.ashbyhq.com/SigNoz/a41d80b2-389e-42c3-817e-feb7c3aa8fff/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-10T05:57:27.364Z",
-   "last_checked_at": "2026-12-15T07:22:10.752Z"
+   "last_checked_at": "2026-12-16T19:23:32.120Z"
   },
   {
    "id": "4bb98d1a-1e46-4733-9d10-f71df52cf36b",
@@ -4139,7 +4109,7 @@
    "apply_url": "https://jobs.ashbyhq.com/SigNoz/cad41ada-ef6b-4539-8f37-31666ea16ae7/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-10T05:57:27.364Z",
-   "last_checked_at": "2026-12-15T07:22:10.752Z"
+   "last_checked_at": "2026-12-16T19:23:32.120Z"
   },
   {
    "id": "2d01aa05-5a8b-49c8-b687-543effedca62",
@@ -4349,7 +4319,7 @@
    "apply_url": "https://jobs.ashbyhq.com/anyone-ai/e825df23-e721-465b-87d7-04a569f7269e/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T07:16:28.434Z",
-   "last_checked_at": "2026-12-15T16:55:13.452Z"
+   "last_checked_at": "2026-12-17T04:56:16.625Z"
   },
   {
    "id": "46c5e10a-522b-4ac5-8245-8ccc31b0c2af",
@@ -4382,7 +4352,7 @@
    "apply_url": "https://jobs.ashbyhq.com/anyone-ai/d515b3df-807e-4dcd-844b-bc25f542381b/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T07:16:28.434Z",
-   "last_checked_at": "2026-12-15T16:55:13.452Z"
+   "last_checked_at": "2026-12-17T04:56:16.625Z"
   },
   {
    "id": "dc68e36f-6341-4b64-9379-fa58f0264b8e",
@@ -4397,7 +4367,7 @@
    "apply_url": "https://jobs.ashbyhq.com/atlan/8e3252f6-90fc-4ec5-abb7-6363df2df55a/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-04T20:48:13.562Z",
-   "last_checked_at": "2026-12-15T16:26:51.004Z"
+   "last_checked_at": "2026-12-17T04:28:01.767Z"
   },
   {
    "id": "33f8b93a-20b0-40ef-9d84-2192c77c6841",
@@ -4412,7 +4382,7 @@
    "apply_url": "https://jobs.ashbyhq.com/anyone-ai/a098e8d8-ff22-43d5-8bc9-8975c5bbca97/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T07:16:28.434Z",
-   "last_checked_at": "2026-12-15T16:55:13.452Z"
+   "last_checked_at": "2026-12-17T04:56:16.625Z"
   },
   {
    "id": "f1f2a4f8-ca4f-4d01-89a5-c5d35b9e2b6b",
@@ -4430,7 +4400,7 @@
    "apply_url": "https://jobs.ashbyhq.com/kantiv/f38fb2c6-2d4d-4d90-848c-e52b2664ff62/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-10T06:04:15.846Z",
-   "last_checked_at": "2026-12-15T13:09:19.915Z"
+   "last_checked_at": "2026-12-17T01:11:37.201Z"
   },
   {
    "id": "cd74ae36-cb73-4204-bb28-ac6510bb9ecc",
@@ -4499,7 +4469,7 @@
    "apply_url": "https://job-boards.greenhouse.io/mesh/jobs/5215881008",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-10T06:14:21.089Z",
-   "last_checked_at": "2026-12-15T05:11:55.887Z"
+   "last_checked_at": "2026-12-16T17:13:13.449Z"
   },
   {
    "id": "61a12da0-59e4-45bc-ae6b-4d4bdc643d69",
@@ -4532,7 +4502,7 @@
    "apply_url": "https://jobs.ashbyhq.com/socure/9a12825d-0267-4663-84cf-601798baeaa9/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-10T06:04:16.517Z",
-   "last_checked_at": "2026-12-15T18:50:49.875Z"
+   "last_checked_at": "2026-12-17T06:51:21.248Z"
   },
   {
    "id": "a22fa948-a326-4394-af70-23208972c033",
@@ -4547,7 +4517,7 @@
    "apply_url": "https://jobs.ashbyhq.com/Clipbook/a4f4c97a-6fc4-454f-af4f-04192ea5d0b1/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T08:03:38.521Z",
-   "last_checked_at": "2026-12-15T14:49:32.211Z"
+   "last_checked_at": "2026-12-17T02:50:49.250Z"
   },
   {
    "id": "38f26bd0-9e68-49e4-89bc-02db6cc6d3a8",
@@ -4562,7 +4532,7 @@
    "apply_url": "https://jobs.ashbyhq.com/chainalysis-careers/4a0910ba-fcda-4cec-9c9a-1a439100a0e1/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T07:52:46.562Z",
-   "last_checked_at": "2026-12-15T13:26:27.836Z"
+   "last_checked_at": "2026-12-17T01:27:58.669Z"
   },
   {
    "id": "f4f106b4-3468-4815-98c5-744a0fa2f935",
@@ -4613,21 +4583,6 @@
    "last_checked_at": "2026-12-16T04:28:26.353Z"
   },
   {
-   "id": "418e4c91-9127-46f5-95d7-1241944f3002",
-   "title": "Cloud Operations Engineer",
-   "company": "Neo4j",
-   "location": "Remote: India",
-   "eligibility": "india",
-   "eligibility_text": "India named by the employer",
-   "role": null,
-   "posted_date": "2026-03-11",
-   "roliva_url": "https://rolivajobs.com/jobs/cloud-operations-engineer-neo4j-418e4c91-9127-46f5-95d7-1241944f3002",
-   "apply_url": "https://boards.greenhouse.io/neo4j/jobs/4662175006?gh_jid=4662175006",
-   "source_ats": "greenhouse",
-   "first_seen_at": "2026-10-10T06:10:43.316Z",
-   "last_checked_at": "2026-12-15T12:58:10.503Z"
-  },
-  {
    "id": "dc755665-eadf-4c8a-b2f5-32cc2acf6149",
    "title": "Senior Software Engineer",
    "company": "Summation",
@@ -4643,7 +4598,7 @@
    "apply_url": "https://jobs.ashbyhq.com/summation/766c0ce5-01fa-4879-8fb1-c5e04afda0ab/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-10T06:13:16.259Z",
-   "last_checked_at": "2026-12-15T15:48:19.464Z"
+   "last_checked_at": "2026-12-17T03:49:39.141Z"
   },
   {
    "id": "ae5f64d7-0c73-4c5b-b7c7-419b194a171d",
@@ -4724,7 +4679,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8355650002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-10T05:47:54.597Z",
-   "last_checked_at": "2026-12-15T13:10:21.187Z"
+   "last_checked_at": "2026-12-17T01:12:40.194Z"
   },
   {
    "id": "bb98c81c-d366-4d6f-b900-a31b11eff132",
@@ -4739,7 +4694,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/8355580002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-10T05:47:54.597Z",
-   "last_checked_at": "2026-12-15T13:10:21.187Z"
+   "last_checked_at": "2026-12-17T01:12:40.194Z"
   },
   {
    "id": "7632cdb2-6207-4c88-a251-6ff90eb4a15c",
@@ -4754,7 +4709,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasenseindia/jobs/8355200002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-10T05:59:31.383Z",
-   "last_checked_at": "2026-12-15T17:15:32.655Z"
+   "last_checked_at": "2026-12-17T05:16:30.262Z"
   },
   {
    "id": "7ce3b477-3b64-4adc-88af-042fb17d7b12",
@@ -4769,40 +4724,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasenseindia/jobs/8354930002",
    "source_ats": "greenhouse",
    "first_seen_at": "2026-10-10T05:59:31.383Z",
-   "last_checked_at": "2026-12-15T17:15:32.655Z"
-  },
-  {
-   "id": "e900f8dd-9908-46b3-946a-82ad51867665",
-   "title": "Lead SDET - Mobile",
-   "company": "HighLevel",
-   "location": "India",
-   "eligibility": "india",
-   "eligibility_text": "India named by the employer",
-   "role": {
-    "slug": "qa-engineer",
-    "label": "QA and test engineer"
-   },
-   "posted_date": "2025-12-24",
-   "roliva_url": "https://rolivajobs.com/jobs/lead-sdet-mobile-highlevel-e900f8dd-9908-46b3-946a-82ad51867665",
-   "apply_url": "https://jobs.lever.co/gohighlevel/6abd14a6-7a91-4c98-9938-72701818d08e/apply",
-   "source_ats": "lever",
-   "first_seen_at": "2026-10-04T20:53:50.443Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
-  },
-  {
-   "id": "8377f095-433a-418d-805d-0788e3016976",
-   "title": "Sr.SDE - Conversations",
-   "company": "HighLevel",
-   "location": "India",
-   "eligibility": "india",
-   "eligibility_text": "India named by the employer",
-   "role": null,
-   "posted_date": "2025-12-18",
-   "roliva_url": "https://rolivajobs.com/jobs/sr-sde-conversations-highlevel-8377f095-433a-418d-805d-0788e3016976",
-   "apply_url": "https://jobs.lever.co/gohighlevel/4ec92bca-2593-4081-85fb-c8288147939d/apply",
-   "source_ats": "lever",
-   "first_seen_at": "2026-10-04T20:53:50.443Z",
-   "last_checked_at": "2026-12-14T20:53:53.151Z"
+   "last_checked_at": "2026-12-17T05:16:30.262Z"
   },
   {
    "id": "e93c888e-42f4-41bf-a752-cdf2a4d35827",
@@ -4850,7 +4772,7 @@
    "apply_url": "https://jobs.lever.co/gohighlevel/b14addba-e132-4dfa-ba07-f69455ac13ae/apply",
    "source_ats": "lever",
    "first_seen_at": "2026-11-10T07:32:47.776Z",
-   "last_checked_at": "2026-12-15T08:54:01.878Z"
+   "last_checked_at": "2026-12-16T20:55:33.272Z"
   },
   {
    "id": "f298d0ed-a738-4f88-9e6e-4a4ffbe18fd0",
@@ -4865,7 +4787,7 @@
    "apply_url": "https://jobs.ashbyhq.com/neara/0393062d-ddc4-4de1-aab3-9e9228b44f2e/application",
    "source_ats": "ashby",
    "first_seen_at": "2026-10-11T07:54:15.025Z",
-   "last_checked_at": "2026-12-15T10:52:06.926Z"
+   "last_checked_at": "2026-12-16T22:53:45.564Z"
   },
   {
    "id": "f45193c7-734a-43d0-ac3c-4fce6e3b60f3",
