@@ -2,7 +2,7 @@
 
 A daily-updated list of **remote roles whose own listing says they are open to candidates in India**, in an Indian region, across APAC, or worldwide. Every role was confirmed open on the employer’s own hiring system within the last 72 hours.
 
-**Last updated:** 2026-12-20 07:33 UTC · **Roles:** 279
+**Last updated:** 2026-12-21 08:59 UTC · **Roles:** 280
 
 > **Read the full listing before you apply.** The employer, not this list, decides who is eligible.
 > Never pay anyone to apply for a job.
@@ -251,10 +251,11 @@ A daily-updated list of **remote roles whose own listing says they are open to c
 |---|---|---|---|---|---|
 | Aptura | Project Management AI Research Contributor | Global | Worldwide | 2026-10-19 | [Details](https://rolivajobs.com/jobs/project-management-ai-research-contributor-aptura-197587af-60b5-4201-85dd-27f9db8bc11b?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/aptura/8f1a4314-7b11-4092-932c-d43144f66171/application) |
 
-### Other roles (144)
+### Other roles (145)
 
 | Company | Role | Location | Eligibility | Posted | Link |
 |---|---|---|---|---|---|
+| HighLevel | Sr. Product Strategy &amp; Growth Manager (Expansion) | India | India | 2026-12-21 | [Details](https://rolivajobs.com/jobs/sr-product-strategy-growth-manager-expansion-highlevel-a624e813-2912-4db5-954f-da6f489cbecd?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.lever.co/gohighlevel/96f8e219-1583-401d-825c-4acd6445b297/apply) |
 | Chainalysis Careers | Senior Business Operations Analyst | India | India | 2026-12-18 | [Details](https://rolivajobs.com/jobs/senior-business-operations-analyst-chainalysis-careers-50ee8c4d-8b45-40c6-b26b-944a5cce51d7?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/chainalysis-careers/ae2bdf9f-cd9a-40bc-810f-239ae5a61c03/application) |
 | Chainalysis Careers | Senior Deal Operations Analyst | India | India | 2026-12-18 | [Details](https://rolivajobs.com/jobs/senior-deal-operations-analyst-chainalysis-careers-0c4787c1-7929-4bf1-b24c-c70cdf606ec8?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.ashbyhq.com/chainalysis-careers/4c8834a4-5859-41f5-b433-a3ce305647d4/application) |
 | HighLevel | Sr. Product Strategy &amp; Growth Manager (Strategic Initiatives) | India | India | 2026-12-18 | [Details](https://rolivajobs.com/jobs/sr-product-strategy-growth-manager-strategic-initiatives-highlevel-0f6f1d20-cb38-4f6d-86d0-1fce1b06d361?utm_source=github&utm_medium=list&utm_campaign=remote-india) · [Apply](https://jobs.lever.co/gohighlevel/97915cb2-38ec-43ed-8936-4fd74c9086b9/apply) |
